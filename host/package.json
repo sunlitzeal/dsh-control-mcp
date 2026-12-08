@@ -1,0 +1,38 @@
+{
+  "name": "dsh-control-host",
+  "version": "0.1.0",
+  "description": "DeepSeek Harness Desktop host plugin for dsh-control-mcp: exposes a local IPC socket to drive DSH sessions live from Antigravity or other MCP clients.",
+  "type": "module",
+  "main": "lib/index.js",
+  "exports": {
+    ".": {
+      "default": "./lib/index.js"
+    },
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "lib",
+    "cordis.patch.yml",
+    "README.md"
+  ],
+  "license": "MIT",
+  "dsh": {
+    "manifestVersion": 1,
+    "engines": {
+      "dsh": ">=0.2.1-rc.2"
+    },
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  },
+  "keywords": [
+    "deepseek-harness",
+    "dsh",
+    "dsh-plugin",
+    "mcp",
+    "dsh-control"
+  ],
+  "engines": {
+    "node": ">=20.0.0"
+  }
+}

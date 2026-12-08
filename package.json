@@ -1,0 +1,19 @@
+{
+  "name": "dsh-control-mcp",
+  "version": "0.1.0",
+  "description": "Custom MCP server and DeepSeek Harness Desktop host plugin for controlling local DSH sessions from Antigravity or other MCP clients.",
+  "type": "module",
+  "license": "MIT",
+  "bin": {
+    "dsh-control-mcp": "src/bin.mjs",
+    "dsh-control-setup": "src/setup.mjs"
+  },
+  "scripts": {
+    "test": "node --test --test-concurrency=1 tests/*.test.mjs",
+    "setup:antigravity": "node src/setup.mjs --antigravity",
+    "pack:host": "node src/pack-host.mjs"
+  },
+  "engines": {
+    "node": ">=20.0.0"
+  }
+}
